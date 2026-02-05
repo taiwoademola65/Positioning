@@ -1,0 +1,55 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+img {
+  width: 200px;
+  margin-left: 550px;
+  margin-top: 12%;
+  position: relative;
+}
+
+.absolute {
+  background-color: black;
+  border-radius: 60%;
+  width: 50px;
+  height: 50px;
+  position: absolute;
+}
+
+#absolute1 {
+  background-color: red;
+  left: 500px;
+}
+
+#absolute2 {
+  background-color: blue;
+  left: 480px;
+  top: 140px;
+}
+
+#absolute3 {
+  background-color: aqua;
+  left: 470px;
+  top: 250px;
+}
+
+#absolute4 {
+  background-color: brown;
+  left: 800px;
+  top: 250px;
+}
+
+#absolute5 {
+  background-color: gold;
+  left: 770px;
+  top: 130px;
+}
+
+#absolute6 {
+  background-color: black;
+  left: 770px;
+  top: 350px;
+}
